@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Costa Cargo </title>
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+
+<body>
+  <!-- MAIN CONTENT -->
+<main class="main-content">
+  <!-- Default Dashboard View -->
+  <div id="dashboard-home" class="content-section active">
+    <h1>Dashboard</h1>
+    <p>Welcome to Costa Cargo HRIS</p>
+  </div>
+
+  <!-- Recruitment Modules -->
+  <div id="recruitment-job-posting" class="content-section">
+    <h1>Job Posting</h1>
+    <p>Manage job postings here.</p>
+  </div>
+
+  <div id="recruitment-registration" class="content-section">
+    <h1>Registration</h1>
+    <p>Applicant registration forms and data.</p>
+  </div>
+
+  <div id="recruitment-interview" class="content-section">
+    <h1>Interview & Selection</h1>
+    <p>Schedule and manage interviews.</p>
+  </div>
+
+  <div id="recruitment-database" class="content-section">
+    <h1>Application Database</h1>
+    <p>View all applications.</p>
+  </div>
+
+  <div id="recruitment-resume" class="content-section">
+    <h1>Resume & Document Tracking</h1>
+    <p>Track submitted documents and resumes.</p>
+  </div>
+
+  <div id="recruitment-status" class="content-section">
+    <h1>Application Status</h1>
+    <p>Check the status of applications.</p>
+  </div>
+
+  <div id="recruitment-archive" class="content-section">
+    <h1>Application Archive</h1>
+    <p>Archived applications.</p>
+  </div>
+</main>
+<!-- HEADER -->
+<header class="header">
+
+  <div class="header-container">
+    <button id="toggleBtn" class="sidebar-toggle" aria-label="Toggle sidebar" type="button">☰</button>
+    <div class="search-wrapper">
+      <input type="text" placeholder="">
+      <span>🔍</span>
+    </div>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside id="sidebar" class="sidebar">
+
+  <!-- SIDEBAR TOP -->
+  <div class="sidebar-header">
+    <img src="Logo.png" class="sidebar-logo" alt="Logo">
+    <div class="sidebar-icons">
+      <span>🔔</span>
+      <span>👤</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="sidebar-nav">
+
+    <!-- Recruitment -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">🧑‍💼</span>
+        <span class="text">Recruitment & Applicants</span>
+      </button>
+      <div class="module-content">
+        <a href="#" data-target="recruitment-job-posting">Job Posting</a>
+        <a href="#" data-target="recruitment-registration">Registration</a>
+        <a href="#" data-target="recruitment-interview">Interview & Selection</a>
+        <a href="#" data-target="recruitment-database">Application Database</a>
+        <a href="#" data-target="recruitment-resume">Resume & Document Tracking</a>
+        <a href="#" data-target="recruitment-status">Application Status</a>
+        <a href="#" data-target="recruitment-archive">Application Archive</a>
+      </div>
+    </div>
+
+    <!-- Onboarding -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">📝</span>
+        <span class="text">Onboarding & Employee Setup</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Requirements Tracking</a>
+        <a href="#">Contract Signing</a>
+        <a href="#">Orientation</a>
+        <a href="#">Training Assignment</a>
+        <a href="#">Employee Profile Setup</a>
+      </div>
+    </div>
+
+    <!-- Performance -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">⭐</span>
+        <span class="text">Performance & Recognition</span>
+      </button>
+      <div class="module-content">
+        <a href="#">KPI Management</a>
+        <a href="#">Monthly / Quarterly Evaluation</a>
+        <a href="#">Evaluation Reports</a>
+        <a href="#">Feedback</a>
+        <a href="#">Rewards & Incentives</a>
+        <a href="#">Recognition Events</a>
+        <a href="#">Public Recognition Board</a>
+      </div>
+    </div>
+
+    <!-- Talent Development -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">🎓</span>
+        <span class="text">Talent Development</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Succession Planning</a>
+        <a href="#">High Potential Identification</a>
+        <a href="#">Critical Role Mapping</a>
+        <a href="#">Training Management</a>
+        <a href="#">Competency Assessment</a>
+        <a href="#">Learning Management System</a>
+      </div>
+    </div>
+
+    <!-- Time & Attendance -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">⏱️</span>
+        <span class="text">Time & Attendance</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Biometric Logs</a>
+        <a href="#">Auto Computation (Late, OT, UT)</a>
+        <a href="#">Daily / Monthly Reports</a>
+        <a href="#">Shift Scheduling</a>
+        <a href="#">Calendar View</a>
+      </div>
+    </div>
+
+    <!-- Timesheets -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">📅</span>
+        <span class="text">Timesheets & Leave</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Timesheet Summary</a>
+        <a href="#">Manual Adjustments</a>
+        <a href="#">Approval Workflow</a>
+        <a href="#">Leave Filing</a>
+        <a href="#">Leave Calendar</a>
+        <a href="#">Leave Credit Tracking</a>
+      </div>
+    </div>
+
+    <!-- Claims -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">💰</span>
+        <span class="text">Claims & Reimbursements</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Claim Submission</a>
+        <a href="#">Receipt Upload</a>
+        <a href="#">Approval Flow</a>
+        <a href="#">Reimbursement Computation</a>
+      </div>
+    </div>
+
+    <!-- Payroll -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">🧾</span>
+        <span class="text">Payroll & Compensation</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Salary & Allowances</a>
+        <a href="#">Deductions & Contributions</a>
+        <a href="#">Payslip Management</a>
+        <a href="#">Compensation Planning</a>
+        <a href="#">Salary Benchmarking</a>
+        <a href="#">Bonuses & Raises</a>
+      </div>
+    </div>
+
+    <!-- Core Human Capital -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">👥</span>
+        <span class="text">Core Human Capital</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Employee Records</a>
+        <a href="#">Attendance Records</a>
+        <a href="#">Leave Records</a>
+        <a href="#">Benefits Management</a>
+        <a href="#">Document Repository</a>
+      </div>
+    </div>
+
+    <!-- Analytics -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">📊</span>
+        <span class="text">HR Analytics & Reports</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Workforce Metrics</a>
+        <a href="#">Turnover Analysis</a>
+        <a href="#">Performance Insights</a>
+        <a href="#">Workforce Planning</a>
+      </div>
+    </div>
+
+    <!-- ESS -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">🙍‍♂️</span>
+        <span class="text">Employee Self-Service (ESS)</span>
+      </button>
+      <div class="module-content">
+        <a href="#">Personal Profile</a>
+        <a href="#">Payslip View</a>
+        <a href="#">Leave Request</a>
+        <a href="#">Attendance View</a>
+        <a href="#">Notifications</a>
+        <a href="#">Login & Security</a>
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="module">
+      <button class="module-btn">
+        <span class="icon">⚙️</span>
+        <span class="text">System Settings</span>
+      </button>
+      <div class="module-content">
+        <a href="#">User Access (Admin View)</a>
+        <a href="#">Role Permissions</a>
+        <a href="#">Audit Logs</a>
+      </div>
+    </div>
+
+  </nav>
+</aside>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-logo-section">
+        <img src="Logo.png" alt="CostaCargo Logo" class="footer-logo">
+      </div>
+      <div class="footer-nav">
+        <a href="#">HOME</a>
+        <a href="#">ABOUT US</a>
+        <a href="#">SERVICES</a>
+        <a href="#">CONTACTS</a>
+      </div>
+    </div>
+    
+    <hr class="footer-divider">
+    
+    <div class="footer-bottom">
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms of use</a>
+        <span class="copyright">@2025-2026 Costa Cargo</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
